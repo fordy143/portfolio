@@ -55,12 +55,17 @@ export function Hero() {
             </svg>
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://v2.onlinejobs.ph/jobseekers/info/3871129"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center transition-colors dark:bg-neutral-800 dark:hover:bg-neutral-700"
+            className="w-12 h-12 rounded-full bg-white hover:bg-gray-100 flex items-center justify-center transition-colors dark:bg-neutral-900 dark:hover:bg-neutral-800"
+            aria-label="OnlineJobs PH"
           >
-            <span className="text-xs">IN</span>
+            <img
+              src="/onlinejobs-ph.png"
+              alt="Online Jobs PH"
+              className="h-6 w-6 object-contain"
+            />
           </a>
           <a
             href="mailto:hengertk@gmail.com"
